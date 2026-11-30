@@ -1,0 +1,96 @@
+{
+  "name": "family_meal",
+  "description": "Repas en famille, réunions de parents et proches",
+  "version": "1.0",
+  "domain": {
+    "id": "family_meal",
+    "label": "Repas en famille",
+    "characteristics": [
+      "Rôles familiaux figés",
+      "Questions personnelles attendues",
+      "Comparaisons implicites",
+      "Rituels et traditions"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "fm_role_trap",
+      "name": "Piège du rôle familial",
+      "description": "L'interlocuteur est ramené à son rôle d'enfant malgré l'âge adulte",
+      "said": "Tu ne comprends pas, tu es trop jeune",
+      "done": "Invisibilisation de l'autonomie adulte",
+      "risk_level": "low",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "fm_comparison",
+      "name": "Comparaison latérale",
+      "description": "Comparaison implicite avec un cousin, frère ou voisin",
+      "said": "Ton cousin a réussi son concours",
+      "done": "Dévaluation par référence à un tiers",
+      "risk_level": "low",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "fm_personal_question",
+      "name": "Question personnelle piège",
+      "description": "Une question intime est posée comme normale dans le cadre familial",
+      "said": "Alors, tu as trouvé quelqu'un ?",
+      "done": "Violation de la sphère privée sous couvert de proximité",
+      "risk_level": "low",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "fm_collective_pressure",
+      "name": "Pression collective",
+      "description": "Une décision individuelle est contestée au nom de l'intérêt familial",
+      "said": "Ce n'est pas juste pour la famille",
+      "done": "Instrumentation de la famille contre l'autonomie",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "fm_double_bind_adult",
+      "name": "Double-bind de l'âge",
+      "description": "Toute assertion d'autonomie est interprétée comme de l'ingratitude",
+      "said": "Tu changes, tu n'es plus le même",
+      "done": "Piège où l'autonomie = rejet de la famille",
+      "risk_level": "medium",
+      "structural_rule": "impossibilite_refutation"
+    }
+  ],
+  "options": [
+    {
+      "id": "fm_boundary",
+      "label": "Pose de limites",
+      "action": "Dire calmement : 'Je préfère ne pas en parler'",
+      "risk": 1,
+      "benefit": "Définition de la sphère privée",
+      "when": "Quand une question dépasse les limites"
+    },
+    {
+      "id": "fm_deflection",
+      "label": "Déviation",
+      "action": "Détourner la conversation sur un sujet neutre",
+      "risk": 0,
+      "benefit": "Sortie du piège sans confrontation",
+      "when": "Quand la tension monte"
+    },
+    {
+      "id": "fm_exit",
+      "label": "Pause",
+      "action": "S'excuser et quitter temporairement la table",
+      "risk": 1,
+      "benefit": "Coupe la séquence de pression",
+      "when": "En cas d'accumulation"
+    },
+    {
+      "id": "fm_humor",
+      "label": "Défense par l'humour",
+      "action": "Répondre par une boutade pour désamorcer",
+      "risk": 0,
+      "benefit": "Maintien des relations sans engagement",
+      "when": "Quand la question est banale mais gênante"
+    }
+  ]
+}

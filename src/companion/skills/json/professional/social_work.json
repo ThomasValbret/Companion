@@ -1,0 +1,96 @@
+{
+  "name": "social_work",
+  "description": "Travail social, accompagnement et médiation sociale",
+  "version": "1.0",
+  "domain": {
+    "id": "social_work",
+    "label": "Travail social",
+    "characteristics": [
+      "Rapport d'aide asymétrique",
+      "Données sensibles (vie personnelle, revenus)",
+      "Évaluation par des indicateurs quantitatifs",
+      "Temporalité d'urgence sociale"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "sw_proximity_blur",
+      "name": "Brouillage de la proximité",
+      "description": "La relation d'aide déborde sur la sphère personnelle du travailleur social",
+      "said": "Je te considère presque comme de la famille",
+      "done": "Confusion des rôles professionnel et personnel",
+      "risk_level": "medium",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "sw_quantitative_pressure",
+      "name": "Pression quantitative",
+      "description": "Le nombre de dossiers traités prime sur la qualité de l'accompagnement",
+      "said": "Il faut boucler plus de dossiers ce mois-ci",
+      "done": "Réduction de l'accompagnement à une métrique",
+      "risk_level": "medium",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "sw_gratitude_obligation",
+      "name": "Obligation de gratitude",
+      "description": "Le bénéficiaire est culpabilisé s'il remet en cause l'accompagnement",
+      "said": "Après tout ce qu'on a fait pour toi",
+      "done": "Inversion de la relation d'aide en dette morale",
+      "risk_level": "high",
+      "structural_rule": "impossibilite_refutation"
+    },
+    {
+      "id": "sw_confidentiality_breach",
+      "name": "Brèche de confidentialité",
+      "description": "Des informations sensibles sont partagées hors du cadre professionnel",
+      "said": "J'en ai parlé à mon collègue pour avis",
+      "done": "Diffusion non autorisée de données sensibles",
+      "risk_level": "critical",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "sw_paternalism",
+      "name": "Paternalisme institutionnel",
+      "description": "Les décisions sont prises pour la personne, pas avec elle",
+      "said": "C'est pour ton bien",
+      "done": "Privation d'autonomie sous couvert de protection",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    }
+  ],
+  "options": [
+    {
+      "id": "sw_charted",
+      "label": "Cadre formalisé",
+      "action": "Établir un contrat d'accompagnement écrit avec objectifs et limites",
+      "risk": 0,
+      "benefit": "Clarification des rôles",
+      "when": "Dès le début de l'accompagnement"
+    },
+    {
+      "id": "sw_droit_acces",
+      "label": "Droit d'accès au dossier",
+      "action": "Demander la communication du dossier et des écrits",
+      "risk": 1,
+      "benefit": "Transparence",
+      "when": "En cas d'opacité"
+    },
+    {
+      "id": "sw_mediateur",
+      "label": "Médiation",
+      "action": "Saisir le médiateur de l'institution ou le défenseur des droits",
+      "risk": 2,
+      "benefit": "Intervention neutre",
+      "when": "En cas de blocage"
+    },
+    {
+      "id": "sw_consentement",
+      "label": "Consentement éclairé",
+      "action": "Demander explication de chaque décision et validation explicite",
+      "risk": 0,
+      "benefit": "Préservation de l'autonomie",
+      "when": "Avant toute décision collective"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+nimble-local/
+nimblecache/
+build/
+*.exe
+*.out
+nimcache/
+companion_journal.json
+companion_journal.reminders.json
+neuroa_journal.json
+*.hypothesis_store.json
+.DS_Store

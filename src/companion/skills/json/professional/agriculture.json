@@ -1,0 +1,96 @@
+{
+  "name": "agriculture",
+  "description": "Agriculture, élevage et exploitation agricole",
+  "version": "1.0",
+  "domain": {
+    "id": "agriculture",
+    "label": "Agriculture/Élevage",
+    "characteristics": [
+      "Temporalité naturelle (saisons, météo)",
+      "Autonomie forte mais dépendance aux coopératives",
+      "Évaluation par rendement et prix du marché",
+      "Travail isolé et physique"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "ag_price_pressure",
+      "name": "Pression des prix",
+      "description": "Le prix d'achat est imposé sans négociation par la coopérative",
+      "said": "C'est le cours du marché, on ne peut pas faire mieux",
+      "done": "Fixation unilatérale du prix par l'acheteur",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "ag_contract_farm",
+      "name": "Contrat de production",
+      "description": "Un contrat engage l'exploitant sur des volumes et des conditions strictes",
+      "said": "Si vous signez, on vous garantit l'achat",
+      "done": "Engagement à long terme avec clauses déséquilibrées",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "ag_isolation_exploitation",
+      "name": "Isolement exploité",
+      "description": "L'absence de collègues est utilisée pour imposer des horaires étendus",
+      "said": "Les animaux n'attendent pas",
+      "done": "Extension des heures sans contrepartie par la contrainte naturelle",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "ag_weather_blame",
+      "name": "Blâme météo",
+      "description": "Un rendement faible est attribué à la gestion alors que la météo en est cause",
+      "said": "Les voisins ont mieux réussi",
+      "done": "Responsabilisation sans tenir compte des facteurs externes",
+      "risk_level": "low",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "ag_indebtedness",
+      "name": "Endettement contrôlé",
+      "description": "L'accès au crédit agricole est conditionné à des choix imposés",
+      "said": "Le prêt est accordé si vous achetez ce matériel",
+      "done": "Conditionnalité financière déguisée en accompagnement",
+      "risk_level": "high",
+      "structural_rule": "changement_cadre"
+    }
+  ],
+  "options": [
+    {
+      "id": "ag_comparison",
+      "label": "Comparaison des offres",
+      "action": "Comparer les offres de plusieurs coopératives ou négoces",
+      "risk": 0,
+      "benefit": "Meilleure position de négociation",
+      "when": "Avant toute signature"
+    },
+    {
+      "id": "ag_contract_review",
+      "label": "Revue de contrat",
+      "action": "Faire relire le contrat par un juriste ou un syndicat agricole",
+      "risk": 1,
+      "benefit": "Protection juridique",
+      "when": "Avant signature"
+    },
+    {
+      "id": "ag_syndicat",
+      "label": "Syndicat agricole",
+      "action": "Contacter un syndicat pour négocier collectivement",
+      "risk": 1,
+      "benefit": "Contrepoids institutionnel",
+      "when": "En cas de pression sur les prix"
+    },
+    {
+      "id": "ag_trace",
+      "label": "Traces techniques",
+      "action": "Documenter les pratiques, rendements et conditions météo",
+      "risk": 0,
+      "benefit": "Preuve en cas de litige",
+      "when": "Tout au long de la campagne"
+    }
+  ]
+}

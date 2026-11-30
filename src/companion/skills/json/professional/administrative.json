@@ -1,0 +1,96 @@
+{
+  "name": "administrative",
+  "description": "Milieu administratif et bureaucratique",
+  "version": "1.0",
+  "domain": {
+    "id": "administrative",
+    "label": "Administratif/Bureaucratique",
+    "characteristics": [
+      "Procédures formalisées",
+      "Dossiers et traces écrites",
+      "Temporalité lente (délais légaux)",
+      "Impersonnalisation des décisions"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "adm_forme_neutre",
+      "name": "Neutralité de forme",
+      "description": "Une décision personnelle est présentée comme une règle générale",
+      "said": "Conformément à la procédure en vigueur...",
+      "done": "Décision individuelle dissimulée derrière une norme",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "adm_renvoi",
+      "name": "Renvoi interminable",
+      "description": "Le dossier est transféré sans décision ni responsable identifié",
+      "said": "Votre dossier est en cours d'instruction",
+      "done": "Suspension indéfinie sans interlocuteur désigné",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "adm_manque_piece",
+      "name": "Manque de pièce récurrent",
+      "description": "Demande répétée de documents déjà fournis",
+      "said": "Il manque la pièce X",
+      "done": "Obstruction par procédure",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "adm_decision_orale",
+      "name": "Décision orale non confirmée",
+      "description": "Une décision importante n'est pas confirmée par écrit",
+      "said": "On vous recontactera",
+      "done": "Absence de trace écrite pour un acte administratif",
+      "risk_level": "high",
+      "structural_rule": "impossibilite_refutation"
+    },
+    {
+      "id": "adm_cadre_change",
+      "name": "Changement de service",
+      "description": "Le dossier change de service sans information du demandeur",
+      "said": "Votre dossier a été transmis au service Y",
+      "done": "Perte de repères et de continuité",
+      "risk_level": "low",
+      "structural_rule": "changement_cadre"
+    }
+  ],
+  "options": [
+    {
+      "id": "adm_relances_ecrites",
+      "label": "Relances écrites",
+      "action": "Envoyer des relances datées par écrit à chaque étape",
+      "risk": 0,
+      "benefit": "Création d'une chronologie objective",
+      "when": "Tout dossier administratif"
+    },
+    {
+      "id": "adm_accuse_reception",
+      "label": "Accusé de réception",
+      "action": "Demander un accusé de réception pour chaque document transmis",
+      "risk": 0,
+      "benefit": "Preuve de transmission",
+      "when": "Dès le dépôt du dossier"
+    },
+    {
+      "id": "adm_droit_acces",
+      "label": "Droit d'accès au dossier",
+      "action": "Demander la communication complète du dossier",
+      "risk": 1,
+      "benefit": "Obtention de la vue d'ensemble",
+      "when": "Quand l'opacité est suspecte"
+    },
+    {
+      "id": "adm_mediateur",
+      "label": "Médiation",
+      "action": "Saisir le médiateur de l'institution",
+      "risk": 2,
+      "benefit": "Intervention d'un tiers neutre",
+      "when": "Quand le blocage dépasse 3 mois"
+    }
+  ]
+}

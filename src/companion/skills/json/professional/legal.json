@@ -1,0 +1,96 @@
+{
+  "name": "legal",
+  "description": "Milieu juridique, avocats, notaires et administrations judiciaires",
+  "version": "1.0",
+  "domain": {
+    "id": "legal",
+    "label": "Juridique/Droit",
+    "characteristics": [
+      "Langage technique normé (codes, jurisprudence)",
+      "Hiérarchie des sources de droit",
+      "Temporalité légale (délais de prescription, recours)",
+      "Confidentialité professionnelle"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "leg_jargon_gate",
+      "name": "Verrouillage par jargon",
+      "description": "L'interlocuteur utilise le langage juridique pour empêcher la compréhension",
+      "said": "Cela relève de la compétence matérielle, pas de la compétence territoriale",
+      "done": "Exclusion de la compréhension par barrière terminologique",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "leg_delay_threat",
+      "name": "Menace par délai",
+      "description": "Un délai légal est utilisé pour créer de l'urgence et presser la décision",
+      "said": "Si vous ne signez pas avant vendredi, vous perdez votre droit",
+      "done": "Instrumentation d'un délai légal pour forcer la main",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "leg_proxy_expertise",
+      "name": "Proxy d'expertise",
+      "description": "Une objection est disqualifiée au nom de l'expertise du professionnel",
+      "said": "Vous n'êtes pas juriste, laissez-moi gérer",
+      "done": "Invisibilisation de l'autonomie du client par l'expertise",
+      "risk_level": "medium",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "leg_cadre_shift",
+      "name": "Changement de cadre procédural",
+      "description": "Passage d'une procédure à une autre sans explication du changement",
+      "said": "On va plutôt passer par une médiation",
+      "done": "Modification unilatérale de la stratégie sans consentement",
+      "risk_level": "medium",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "leg_double_bind_defense",
+      "name": "Double-bind de la défense",
+      "description": "Toute défense active est interprétée comme de l'agressivité",
+      "said": "Si vous contestez, cela va vous desservir",
+      "done": "Piège où l'acceptation passive ou la contestation active sont pénalisées",
+      "risk_level": "high",
+      "structural_rule": "impossibilite_refutation"
+    }
+  ],
+  "options": [
+    {
+      "id": "leg_questions_ecrites",
+      "label": "Questions écrites",
+      "action": "Poser toute question par écrit pour forcer une réponse structurée",
+      "risk": 0,
+      "benefit": "Trace et obligation de réponse",
+      "when": "Dès le premier rendez-vous"
+    },
+    {
+      "id": "leg_second_avis",
+      "label": "Second avis",
+      "action": "Consulter un autre professionnel du droit pour valider la stratégie",
+      "risk": 1,
+      "benefit": "Contre-expertise et validation",
+      "when": "Quand la stratégie proposée semble unique ou forcée"
+    },
+    {
+      "id": "leg_delai_legal",
+      "label": "Délai légal de rétractation",
+      "action": "Vérifier le délai de rétractation ou de recours applicable",
+      "risk": 0,
+      "benefit": "Connaissance de ses droits temporels",
+      "when": "Avant toute signature"
+    },
+    {
+      "id": "leg_mediation",
+      "label": "Médiation externe",
+      "action": "Saisir un médiateur de la consommation ou du barreau",
+      "risk": 2,
+      "benefit": "Intervention neutre en cas de conflit",
+      "when": "Quand le dialogue est bloqué"
+    }
+  ]
+}

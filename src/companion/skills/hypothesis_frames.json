@@ -1,0 +1,86 @@
+{
+  "name": "nt_certainty",
+  "description": "Cadres d'évaluation d'hypothèses pour pensée neuro-atypique",
+  "version": "1.0",
+  "frames": [
+    {
+      "id": "peur_reelle",
+      "label": "Peur réelle (gestion de risque)",
+      "description": "L'autre agit par peur légitime d'un risque concret",
+      "support_cues": [
+        "Un praticien réputé est invoqué",
+        "Les mesures sont graduelles",
+        "Le ton est formel et institutionnel"
+      ],
+      "contradiction_cues": [
+        "Si c'était purement médical, l'échange serait privé",
+        "La gradation n'a pas de date de fin",
+        "L'absence de consentement du sujet"
+      ],
+      "verdict": "LA PEUR EXISTE, MAIS ELLE EST GÉRÉE PAR L'EXPOSITION PUBLIQUE",
+      "color": "amber"
+    },
+    {
+      "id": "humiliation_structurelle",
+      "label": "Humiliation structurelle",
+      "description": "L'humiliation n'est pas intentionnelle mais inhérente à la structure",
+      "support_cues": [
+        "Diffusion à un large groupe",
+        "Mention d'antécédents sensibles",
+        "Absence de consentement"
+      ],
+      "contradiction_cues": [
+        "Il n'y a pas d'insulte directe",
+        "La procédure semble régulière",
+        "L'autre se présente comme bienveillant"
+      ],
+      "verdict": "L'HUMILIATION EST STRUCTURELLE, PAS INTENTIONNELLE",
+      "color": "orange"
+    },
+    {
+      "id": "les_deux",
+      "label": "Les deux simultanément",
+      "description": "La situation réalise plusieurs fonctions en même temps",
+      "support_cues": [
+        "Protection juridique du service",
+        "Mise en spectacle de la différence",
+        "Aucune contradiction interne"
+      ],
+      "contradiction_cues": [],
+      "verdict": "CE N'EST PAS 'OU'. C'EST 'ET'.",
+      "color": "red"
+    },
+    {
+      "id": "projection_defensive",
+      "label": "Projection défensive",
+      "description": "L'autre projette ses propres anxiétés sur le sujet",
+      "support_cues": [
+        "Sur-justification inhabituelle",
+        "Ton plus défensif que nécessaire",
+        "Mention de risques sans fondement factuel"
+      ],
+      "contradiction_cues": [
+        "L'autre a une légitimité hiérarchique",
+        "Les procédures sont formellement respectées"
+      ],
+      "verdict": "LA DÉFENSIVE EST RÉELLE MAIS PAS FORCEMENT HOSTILE",
+      "color": "yellow"
+    },
+    {
+      "id": "bienveillance_instrumentale",
+      "label": "Bienveillance instrumentale",
+      "description": "L'aide apparente sert à d'autres objectifs institutionnels",
+      "support_cues": [
+        "L'aide est conditionnée à la conformité",
+        "La mesure protège l'institution plus que l'individu",
+        "Le sujet n'a pas de recours"
+      ],
+      "contradiction_cues": [
+        "L'autre semble sincèrement préoccupé",
+        "Les mesures peuvent être bien intentionnées"
+      ],
+      "verdict": "LA BIENVEILLANCE EST RÉELLE MAIS INSTRUMENTALISÉE",
+      "color": "amber"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "reception_reader",
+  "description": "Cadres d'analyse de la réception d'une phrase par le destinataire",
+  "version": "1.0",
+  "frames": [
+    {
+      "id": "anticipation",
+      "label": "Anticipation",
+      "description": "La phrase montre que l'on n'est pas passif",
+      "example": "J'étais en train de vous écrire",
+      "institutional_effect": "Anticipation : vous n'êtes pas passif, vous étiez déjà en mouvement",
+      "protects": "Contre l'étiquette de 'celui qui attend qu'on lui parle'",
+      "risks": "Peut être lu comme de la défensive anticipée"
+    },
+    {
+      "id": "validation_ton",
+      "label": "Validation du ton",
+      "description": "On valide la décision de l'émetteur sans valider le contenu",
+      "example": "Tombe à juste propos",
+      "institutional_effect": "Validation de la décision de l'émetteur",
+      "protects": "Vous ne contestez pas la légitimité de la prise de parole",
+      "risks": "Peut valider implicitement la frame"
+    },
+    {
+      "id": "nommage_defensif",
+      "label": "Nommage défensif",
+      "description": "On nomme soi-même la frame défensive de l'autre",
+      "example": "Perturbantes + prudence",
+      "institutional_effect": "Vous nommez vous-même la frame défensive de l'autre",
+      "protects": "Désamorcement : il ne peut pas vous accuser de ne pas comprendre la gravité",
+      "risks": "Peut être lu comme un procès d'intention"
+    },
+    {
+      "id": "affirmation_lucidite",
+      "label": "Affirmation de lucidité",
+      "description": "On affirme sa propre conscience de la situation",
+      "example": "Pleine conscience de cela",
+      "institutional_effect": "Vous affirmez votre lucidité",
+      "protects": "Contre l'infantilisation ('il ne se rend pas compte')",
+      "risks": "Peut être perçu comme arrogant ou défensif"
+    },
+    {
+      "id": "reddition_tactique",
+      "label": "Reddition tactique",
+      "description": "On reconnaît la supériorité hiérarchique sans se soumettre intérieurement",
+      "example": "Je remercie de l'accepter",
+      "institutional_effect": "Reconnaissance explicite de la supériorité hiérarchique",
+      "protects": "C'est une reddition tactique, pas une soumission réelle. Vous prenez acte du rapport de force.",
+      "risks": "Peut être perçu comme trop soumis"
+    },
+    {
+      "id": "projection_positive",
+      "label": "Projection positive",
+      "description": "On projette un avenir meilleur sans nier le présent",
+      "example": "Espoir d'élargir",
+      "institutional_effect": "Projection positive",
+      "protects": "Vous ne vous enfermez pas dans le rôle définitif",
+      "risks": "Peut être lu comme du déni ou de l'optimisme naïf"
+    },
+    {
+      "id": "anticipation_accusation",
+      "label": "Anticipation d'accusation",
+      "description": "On établit un standard élevé de conformité pour se prémunir",
+      "example": "Serai scrupuleux au respect du cadre",
+      "institutional_effect": "Anticipation de l'accusation future",
+      "protects": "Vous établissez un standard de conformité élevé, rendant plus difficile l'accusation de transgression",
+      "risks": "Peut être perçu comme méfiant ou défensif"
+    },
+    {
+      "id": "execution_proactive",
+      "label": "Exécution proactive",
+      "description": "On agit sans attendre d'être rappelé",
+      "example": "Prendrai attache demain",
+      "institutional_effect": "Exécution proactive sans attendre qu'on vous rappelle",
+      "protects": "Contre l'étiquette de passivité ou d'oubli",
+      "risks": "Peut être perçu comme pressé ou anxieux"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+name: romantic_date
+description: Rendez-vous amoureux, rencontres romantiques et séduction
+version: "1.0"
+
+domain:
+  id: romantic_date
+  label: Rendez-vous amoureux
+  characteristics:
+    - "Évaluation réciproque"
+    - "Communication non verbale forte"
+    - "Vulnérabilité attendue"
+    - "Normes de genre implicites"
+
+patterns:
+  - id: rd_speed_pressure
+    name: "Pression à la rapidité"
+    description: "La relation est accélérée pour empêcher la réflexion"
+    said: "Je ne sors pas avec quelqu'un qui n'est pas sûr"
+    done: "Forçage du rythme relationnel"
+    risk_level: medium
+    structural_rule: forme_fonction
+
+  - id: rd_intimacy_trap
+    name: "Piège à l'intimité"
+    description: "La confiance est demandée prématurément comme preuve d'intérêt"
+    said: "Si tu ne me fais pas confiance, ça ne marchera jamais"
+    done: "Extorsion de la confiance par chantage relationnel"
+    risk_level: high
+    structural_rule: impossibilite_refutation
+
+  - id: rd_ghosting_threat
+    name: "Menace de disparition"
+    description: "L'éloignement est menacé pour obtenir une concession"
+    said: "Si tu continues comme ça, je pars"
+    done: "Chantage à l'abandon"
+    risk_level: high
+    structural_rule: asymetrie_distribution
+
+  - id: rd_comparison
+    name: "Comparaison latérale"
+    description: "Comparaison avec un ex ou une connaissance pour déstabiliser"
+    said: "Mon ex faisait ça différemment"
+    done: "Dévaluation par référence à un tiers"
+    risk_level: medium
+    structural_rule: asymetrie_distribution
+
+  - id: rd_boundary_test
+    name: "Test des limites"
+    description: "Les limites sont progressivement repoussées pour tester la résistance"
+    said: "Pourquoi tu dis non ? Tu ne me fais pas confiance ?"
+    done: "Érosion progressive des limites personnelles"
+    risk_level: high
+    structural_rule: impossibilite_refutation
+
+options:
+  - id: rd_time_limit
+    label: "Rendez-vous court"
+    action: "Prévoir un RDV court (café, balade) pour la première rencontre"
+    risk: 0
+    benefit: "Sortie facile si inconfort"
+    when: "Première rencontre"
+
+  - id: rd_public_place
+    label: "Lieu public"
+    action: "Choisir un lieu public et fréquenté"
+    risk: 0
+    benefit: "Sécurité et repli possible"
+    when: "Premières rencontres"
+
+  - id: rd_boundary
+    label: "Affirmation des limites"
+    action: "Dire clairement et calmement ses limites"
+    risk: 1
+    benefit: "Filtre les personnes incompatibles"
+    when: "Dès que les limites sont testées"
+
+  - id: rd_exit
+    label: "Sortie rapide"
+    action: "Quitter la situation sans justification si le malaise est fort"
+    risk: 1
+    benefit: "Protection immédiate"
+    when: "En cas de malaise intense"
