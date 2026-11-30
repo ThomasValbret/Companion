@@ -1,0 +1,96 @@
+{
+  "name": "transport",
+  "description": "Transport routier, logistique et livraison",
+  "version": "1.0",
+  "domain": {
+    "id": "transport",
+    "label": "Transport/Logistique",
+    "characteristics": [
+      "Temporalité stricte (créneaux, livraisons)",
+      "Autonomie sur la route",
+      "Métriques de performance (temps, kilométrage)",
+      "Hiérarchie dispatcher/chauffeur"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "tr_time_pressure",
+      "name": "Pression temporelle",
+      "description": "Des délais impossibles sont imposés sans tenir compte des contraintes réelles",
+      "said": "Tu dois être là dans 20 minutes",
+      "done": "Imposition d'un délai irréaliste",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "tr_hours_blur",
+      "name": "Brouillage des horaires",
+      "description": "Les heures de pause et de repos sont considérées comme du temps perdu",
+      "said": "Tu peux faire cette livraison pendant ta pause",
+      "done": "Annulation du temps de repos",
+      "risk_level": "high",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "tr_fuel_blame",
+      "name": "Blâme sur la consommation",
+      "description": "La consommation de carburant est utilisée comme proxy de performance",
+      "said": "Tu consommes plus que la moyenne",
+      "done": "Évaluation indirecte via un indicateur non pertinent",
+      "risk_level": "low",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "tr_isolation_control",
+      "name": "Contrôle par isolement",
+      "description": "La surveillance GPS est utilisée pour un contrôle permanent",
+      "said": "C'est pour ta sécurité et celle de la marchandise",
+      "done": "Surveillance déguisée en protection",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "tr_damage_debt",
+      "name": "Dette de dommage",
+      "description": "Un dommage matériel est imputé au chauffeur sans preuve",
+      "said": "C'était toi sur le trajet, c'est de ta responsabilité",
+      "done": "Responsabilisation systématique sans enquête",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    }
+  ],
+  "options": [
+    {
+      "id": "tr_trace_horaire",
+      "label": "Tracé horaire",
+      "action": "Noter précisément les heures de conduite, de pause et d'attente",
+      "risk": 0,
+      "benefit": "Preuve en cas de litige",
+      "when": "Chaque jour"
+    },
+    {
+      "id": "tr_refus_danger",
+      "label": "Refus de danger",
+      "action": "Refuser une livraison si les conditions de sécurité ne sont pas réunies",
+      "risk": 1,
+      "benefit": "Protection juridique et physique",
+      "when": "En cas de dépassement des limites légales"
+    },
+    {
+      "id": "tr_photos",
+      "label": "Photos de chargement",
+      "action": "Photographier l'état de la marchandise au chargement et déchargement",
+      "risk": 0,
+      "benefit": "Preuve matérielle",
+      "when": "Avant et après chaque livraison"
+    },
+    {
+      "id": "tr_syndicat",
+      "label": "Appui syndical",
+      "action": "Contacter un syndicat du transport en cas de pression abusive",
+      "risk": 2,
+      "benefit": "Défense collective",
+      "when": "En cas de répétition"
+    }
+  ]
+}

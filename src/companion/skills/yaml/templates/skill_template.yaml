@@ -1,0 +1,85 @@
+# Template pour créer un nouveau skill de contexte
+# Copiez ce fichier et remplacez les valeurs entre <chevrons>
+
+name: <identifier_court>
+description: <Description du milieu ou de la situation>
+version: "1.0"
+
+domain:
+  id: <identifier_unique>
+  label: <Label lisible>
+  characteristics:
+    - "<Caractéristique 1>"
+    - "<Caractéristique 2>"
+    - "<Caractéristique 3>"
+    - "<Caractéristique 4>"
+
+patterns:
+  - id: <prefix>_pattern_1
+    name: "<Nom du pattern>"
+    description: "<Description du mécanisme>"
+    said: "<Ce qui est dit, entre guillemets>"
+    done: "<Ce qui est fait, mécanisme sous-jacent>"
+    risk_level: <low|medium|high|critical>
+    structural_rule: <forme_fonction|proxy|asymetrie_distribution|impossibilite_refutation|changement_cadre>
+
+  - id: <prefix>_pattern_2
+    name: "<Nom du pattern>"
+    description: "<Description du mécanisme>"
+    said: "<Ce qui est dit>"
+    done: "<Ce qui est fait>"
+    risk_level: <low|medium|high|critical>
+    structural_rule: <forme_fonction|proxy|asymetrie_distribution|impossibilite_refutation|changement_cadre>
+
+  - id: <prefix>_pattern_3
+    name: "<Nom du pattern>"
+    description: "<Description du mécanisme>"
+    said: "<Ce qui est dit>"
+    done: "<Ce qui est fait>"
+    risk_level: <low|medium|high|critical>
+    structural_rule: <forme_fonction|proxy|asymetrie_distribution|impossibilite_refutation|changement_cadre>
+
+  - id: <prefix>_pattern_4
+    name: "<Nom du pattern>"
+    description: "<Description du mécanisme>"
+    said: "<Ce qui est dit>"
+    done: "<Ce qui est fait>"
+    risk_level: <low|medium|high|critical>
+    structural_rule: <forme_fonction|proxy|asymetrie_distribution|impossibilite_refutation|changement_cadre>
+
+  - id: <prefix>_pattern_5
+    name: "<Nom du pattern>"
+    description: "<Description du mécanisme>"
+    said: "<Ce qui est dit>"
+    done: "<Ce qui est fait>"
+    risk_level: <low|medium|high|critical>
+    structural_rule: <forme_fonction|proxy|asymetrie_distribution|impossibilite_refutation|changement_cadre>
+
+options:
+  - id: <prefix>_option_1
+    label: "<Label de l'option>"
+    action: "<Description de l'action>"
+    risk: <0|1|2>
+    benefit: "<Bénéfice attendu>"
+    when: "<Quand appliquer>"
+
+  - id: <prefix>_option_2
+    label: "<Label de l'option>"
+    action: "<Description de l'action>"
+    risk: <0|1|2>
+    benefit: "<Bénéfice attendu>"
+    when: "<Quand appliquer>"
+
+  - id: <prefix>_option_3
+    label: "<Label de l'option>"
+    action: "<Description de l'action>"
+    risk: <0|1|2>
+    benefit: "<Bénéfice attendu>"
+    when: "<Quand appliquer>"
+
+  - id: <prefix>_option_4
+    label: "<Label de l'option>"
+    action: "<Description de l'action>"
+    risk: <0|1|2>
+    benefit: "<Bénéfice attendu>"
+    when: "<Quand appliquer>"

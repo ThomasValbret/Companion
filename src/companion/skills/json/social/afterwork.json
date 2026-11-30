@@ -1,0 +1,96 @@
+{
+  "name": "afterwork",
+  "description": "Afterwork, apéros et sorties entre collègues",
+  "version": "1.0",
+  "domain": {
+    "id": "afterwork",
+    "label": "Afterwork/Collègues",
+    "characteristics": [
+      "Frontière pro/perso floue",
+      "Hiérarchie présente mais niée",
+      "Alcool comme levier social",
+      "Informations stratégiques en circulation"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "aw_hierarchy_denial",
+      "name": "Déni de hiérarchie",
+      "description": "La hiérarchie professionnelle est niée pour forcer la proximité",
+      "said": "Ici on est entre nous, pas au bureau",
+      "done": "Suppression artificielle des distances de pouvoir",
+      "risk_level": "medium",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "aw_alcohol_pressure",
+      "name": "Pression alcoolique",
+      "description": "Le refus de boire est interprété comme un rejet du groupe",
+      "said": "Allez, un petit verre, c'est pas la mort",
+      "done": "Conformité par la consommation",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "aw_confidential_leak",
+      "name": "Fuite confidentielle",
+      "description": "Des informations professionnelles sont échangées dans un cadre informel",
+      "said": "Entre nous, le prochain recrutement...",
+      "done": "Partage d'info sensible hors cadre",
+      "risk_level": "medium",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "aw_exclusion",
+      "name": "Exclusion par non-participation",
+      "description": "Ne pas participer est interprété comme un manque d'esprit d'équipe",
+      "said": "Tu ne viens jamais, tu n'es pas solidaire",
+      "done": "Obligation de présence sociale",
+      "risk_level": "low",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "aw_gossip",
+      "name": "Commérage stratégique",
+      "description": "Des rumeurs sont diffusées pour tester les réactions",
+      "said": "On m'a dit que le service allait être réorganisé",
+      "done": "Collecte d'information par rumeur",
+      "risk_level": "low",
+      "structural_rule": "proxy"
+    }
+  ],
+  "options": [
+    {
+      "id": "aw_limit",
+      "label": "Limites de consommation",
+      "action": "Définir à l'avance un nombre de verres et s'y tenir",
+      "risk": 0,
+      "benefit": "Maintien du contrôle",
+      "when": "Avant l'arrivée"
+    },
+    {
+      "id": "aw_time_limit",
+      "label": "Limite horaire",
+      "action": "Prévoir une excuse pour partir à une heure fixe",
+      "risk": 0,
+      "benefit": "Sortie contrôlée",
+      "when": "Avant l'événement"
+    },
+    {
+      "id": "aw_neutrality",
+      "label": "Neutralité professionnelle",
+      "action": "Éviter tout commentaire sur collègues ou stratégie",
+      "risk": 0,
+      "benefit": "Protection de la réputation",
+      "when": "Tout au long de l'afterwork"
+    },
+    {
+      "id": "aw_excuse",
+      "label": "Excuse polie",
+      "action": "Décliner l'invitation poliment sans justification",
+      "risk": 1,
+      "benefit": "Préservation de l'énergie",
+      "when": "En cas de fatigue ou de sur-stimulation"
+    }
+  ]
+}

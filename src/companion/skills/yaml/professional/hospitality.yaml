@@ -1,0 +1,82 @@
+name: hospitality
+description: Hôtellerie, restauration et services de proximité
+version: "1.0"
+
+domain:
+  id: hospitality
+  label: Hôtellerie/Restauration
+  characteristics:
+    - "Temporalité irrégulière (week-ends, soirs)"
+    - "Hiérarchie forte (chef, manager, équipier)"
+    - "Évaluation par le client (avis, tips)"
+    - "Culture du 'service avec le sourire'"
+
+patterns:
+  - id: hos_emotional_labor
+    name: "Travail émotionnel imposé"
+    description: "La performance émotionnelle devient un critère d'évaluation"
+    said: "Tu n'as pas l'air très enthousiaste ce soir"
+    done: "Évaluation de la conformité émotionnelle, pas de la compétence technique"
+    risk_level: medium
+    structural_rule: proxy
+
+  - id: hos_tips_pressure
+    name: "Pression par les pourboires"
+    description: "La rémunération variable dépend d'une évaluation subjective du client"
+    said: "Les clients apprécient quand tu es plus présent"
+    done: "Responsabilisation de la rémunération sur le comportement personnel"
+    risk_level: low
+    structural_rule: asymetrie_distribution
+
+  - id: hos_schedule_informal
+    name: "Changement d'horaire informel"
+    description: "Modification des horaires sans préavis écrit ni compensation"
+    said: "On va avoir besoin de toi demain soir en plus"
+    done: "Extension du temps de travail sans formalisation"
+    risk_level: medium
+    structural_rule: forme_fonction
+
+  - id: hos_customer_blame
+    name: "Blâme par le client"
+    description: "Un conflit client est systématiquement attribué à l'employé"
+    said: "Le client n'a jamais tort"
+    done: "Responsabilisation unilatérale sans analyse du conflit"
+    risk_level: medium
+    structural_rule: asymetrie_distribution
+
+  - id: hos_team_spirit
+    name: "Esprit d'équipe obligatoire"
+    description: "La solidarité avec l'équipe est invoquée pour accepter des charges supplémentaires"
+    said: "L'équipe compte sur toi"
+    done: "Utilisation de la cohésion comme levier de pression"
+    risk_level: low
+    structural_rule: forme_fonction
+
+options:
+  - id: hos_trace_ecrite
+    label: "Traces écrites"
+    action: "Demander confirmation écrite de tout changement d'horaire ou de fonction"
+    risk: 0
+    benefit: "Preuve en cas de litige"
+    when: "Dès le début du contrat"
+
+  - id: hos_refus_politesse
+    label: "Refus poli"
+    action: "Refuser poliment mais fermement les modifications sans préavis"
+    risk: 1
+    benefit: "Définition des limites"
+    when: "Quand les horaires changent sans préavis"
+
+  - id: hos_syndicat
+    label: "Représentation"
+    action: "Contacter le délégué du personnel ou un syndicat"
+    risk: 2
+    benefit: "Appui institutionnel"
+    when: "En cas de répétition"
+
+  - id: hos_journal
+    label: "Journal de bord"
+    action: "Noter chaque incident avec date, heure et témoin"
+    risk: 0
+    benefit: "Dossier factuel"
+    when: "Dès le premier incident"

@@ -1,0 +1,79 @@
+{
+  "name": "literal_decoder",
+  "description": "Patterns de décodage littéral : ce qui est dit vs ce qui est fait concrètement",
+  "version": "1.0",
+  "patterns": [
+    {
+      "id": "destinataires",
+      "label": "Destinataires",
+      "category": "exposition",
+      "description": "Le nombre de destinataires détermine le caractère public/privé du message",
+      "said_template": "Groupe de N personnes + cadre + secrétaire",
+      "done_template": "Publication institutionnelle de conditions spécifiques à M personnes",
+      "weight": 1.0
+    },
+    {
+      "id": "precedent_medical",
+      "label": "Précédent médical/confidentiel",
+      "category": "exposition",
+      "description": "L'invocation d'antécédents médicaux dans un contexte professionnel public",
+      "said_template": "Difficultés passées + recommandations d'un praticien",
+      "done_template": "Antécédents médicaux/confidentiels invoqués comme justification publique",
+      "weight": 1.2
+    },
+    {
+      "id": "mesures_restrictives",
+      "label": "Mesures restrictives",
+      "category": "restriction",
+      "description": "Des mesures présentées comme protectrices réduisent l'autonomie",
+      "said_template": "X patients / semaine, entretiens supervisés",
+      "done_template": "Charge de travail réduite à P% de la norme ; absence d'autonomie",
+      "weight": 1.1
+    },
+    {
+      "id": "temporalite_floue",
+      "label": "Temporalité floue",
+      "category": "délai",
+      "description": "Un report sans date concrète laisse la décision unilatérale à l'autorité",
+      "said_template": "Nous ferons le point en fin de semaine",
+      "done_template": "Évaluation à une semaine, décision unilatérale de l'autorité",
+      "weight": 0.9
+    },
+    {
+      "id": "politesse_instrumentale",
+      "label": "Politesse instrumentale",
+      "category": "masquage",
+      "description": "Une formule de courtoisie qui masque un ordre impératif",
+      "said_template": "Je remercie d'avance du respect de ces consignes",
+      "done_template": "Ordre impératif masqué dans une formule de courtoisie",
+      "weight": 0.8
+    },
+    {
+      "id": "bienveillance_administrative",
+      "label": "Bienveillance administrative",
+      "category": "masquage",
+      "description": "Un acte administratif présenté comme un soin ou un accompagnement",
+      "said_template": "Nous mettons en place un accompagnement personnalisé",
+      "done_template": "Mise sous surveillance individuelle avec rapport hiérarchique",
+      "weight": 1.0
+    },
+    {
+      "id": "autonomie_reduite",
+      "label": "Autonomie réduite",
+      "category": "restriction",
+      "description": "La réduction d'autonomie est présentée comme une mesure temporaire",
+      "said_template": "Dans un premier temps, vous serez sous supervision",
+      "done_template": "Gradation restrictive sans date de fin, sous couvert de prudence",
+      "weight": 1.1
+    },
+    {
+      "id": "reference_autorite",
+      "label": "Référence à une autorité externe",
+      "category": "légitimation",
+      "description": "Une autorité externe est invoquée pour légitimer une décision",
+      "said_template": "Sur recommandation de / conformément aux recommandations de",
+      "done_template": "Externalisation de la responsabilité décisionnelle",
+      "weight": 0.9
+    }
+  ]
+}

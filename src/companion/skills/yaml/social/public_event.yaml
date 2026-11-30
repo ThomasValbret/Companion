@@ -1,0 +1,82 @@
+name: public_event
+description: Événements publics, réunions citoyennes, manifestations
+version: "1.0"
+
+domain:
+  id: public_event
+  label: Événement public
+  characteristics:
+    - "Hiérarchie cachée (organisateurs, participants)"
+    - "Dynamique de foule"
+    - "Discours collectifs"
+    - "Temporalité contrainte (programme, horaire)"
+
+patterns:
+  - id: pe_collective_frame
+    name: "Cadre collectif imposé"
+    description: "L'individu est ramené à la position de membre d'un groupe"
+    said: "Nous sommes tous d'accord ici"
+    done: "Effacement de la dissidence par le collectif"
+    risk_level: medium
+    structural_rule: asymetrie_distribution
+
+  - id: pe_speaker_authority
+    name: "Autorité de l'orateur"
+    description: "La parole est monopolisée par une figure d'autorité"
+    said: "Laissez-moi finir, je sais de quoi je parle"
+    done: "Contrôle du temps de parole par statut"
+    risk_level: low
+    structural_rule: proxy
+
+  - id: pe_emotional_escalation
+    name: "Montée émotionnelle"
+    description: "L'émotion collective est utilisée pour empêcher la réflexion"
+    said: "Nous devons agir maintenant !"
+    done: "Accélération par l'affect"
+    risk_level: medium
+    structural_rule: forme_fonction
+
+  - id: pe_minority_silencing
+    name: "Silence minoritaire"
+    description: "Une voix dissidente est noyée dans le bruit ou l'indifférence"
+    said: "On reviendra là-dessus plus tard"
+    done: "Report infini de la question gênante"
+    risk_level: medium
+    structural_rule: impossibilite_refutation
+
+  - id: pe_spontaneity_pressure
+    name: "Pression à la spontanéité"
+    description: "La participation est attendue immédiatement, sans préparation"
+    said: "Qui veut prendre la parole ?"
+    done: "Exposition publique sans temps de préparation"
+    risk_level: low
+    structural_rule: asymetrie_distribution
+
+options:
+  - id: pe_observer
+    label: "Position d'observateur"
+    action: "Choisir une position périphérique pour réduire l'exposition"
+    risk: 0
+    benefit: "Contrôle de l'engagement"
+    when: "Dès l'arrivée"
+
+  - id: pe_questions
+    label: "Questions écrites"
+    action: "Poser des questions par écrit plutôt qu'à l'oral"
+    risk: 1
+    benefit: "Préparation et contrôle du message"
+    when: "En cas de prise de parole"
+
+  - id: pe_exit
+    label: "Sortie"
+    action: "Quitter l'événement si la tension devient insupportable"
+    risk: 1
+    benefit: "Protection sensorielle et émotionnelle"
+    when: "En cas de sur-stimulation"
+
+  - id: pe_debrief
+    label: "Débriefing"
+    action: "Noter ses impressions et les points clés après l'événement"
+    risk: 0
+    benefit: "Traitement différé de l'information"
+    when: "Dès la sortie"

@@ -1,0 +1,82 @@
+name: friendly_meeting
+description: Rencontres amicales, sorties entre amis et loisirs
+version: "1.0"
+
+domain:
+  id: friendly_meeting
+  label: Rencontres amicales
+  characteristics:
+    - "Égalité apparente"
+    - "Reciprocité attendue"
+    - "Conversations légères"
+    - "Dynamique de groupe"
+
+patterns:
+  - id: fm_reciprocity_trap
+    name: "Piège de la réciprocité"
+    description: "Un service rendu crée une dette sociale implicite"
+    said: "Je t'ai dépanné l'autre fois, tu peux me rendre ce service"
+    done: "Instrumentation de l'amitié comme contrat"
+    risk_level: low
+    structural_rule: forme_fonction
+
+  - id: fm_group_pressure
+    name: "Pression de groupe"
+    description: "La décision du groupe prime sur la préférence individuelle"
+    said: "On a voté, c'est la majorité qui décide"
+    done: "Soumission démocratique à la préférence majoritaire"
+    risk_level: low
+    structural_rule: asymetrie_distribution
+
+  - id: fm_confession_pressure
+    name: "Pression à la confidence"
+    description: "La proximité est utilisée pour obtenir des informations personnelles"
+    said: "Entre amis, tu peux me dire"
+    done: "Extraction d'information par la confiance"
+    risk_level: low
+    structural_rule: changement_cadre
+
+  - id: fm_exclusion_joke
+    name: "Exclusion par la blague"
+    description: "Une remarque dévalorisante est présentée comme une plaisanterie"
+    said: "Je plaisante, ne sois pas susceptible"
+    done: "Attaque déguisée en humour"
+    risk_level: low
+    structural_rule: proxy
+
+  - id: fm_availability_test
+    name: "Test de disponibilité"
+    description: "La réactivité aux messages est évaluée comme signe d'amitié"
+    said: "Tu réponds jamais, on dirait que tu t'en fiches"
+    done: "Contrôle par la disponibilité temporelle"
+    risk_level: low
+    structural_rule: proxy
+
+options:
+  - id: fm_boundaries
+    label: "Limites claires"
+    action: "Communiquer calmement ses limites de temps et d'énergie"
+    risk: 1
+    benefit: "Relation plus saine"
+    when: "Dès le début de la relation"
+
+  - id: fm_delay
+    label: "Délai de réponse"
+    action: "Répondre aux messages quand on le souhaite, pas sous pression"
+    risk: 0
+    benefit: "Autonomie temporelle"
+    when: "Tout au long de la relation"
+
+  - id: fm_neutrality
+    label: "Neutralité"
+    action: "Ne pas prendre parti dans les conflits de groupe"
+    risk: 0
+    benefit: "Préservation des relations"
+    when: "En cas de conflit latéral"
+
+  - id: fm_exit
+    label: "Pause"
+    action: "Prendre du temps pour soi sans justification"
+    risk: 1
+    benefit: "Recharge énergétique"
+    when: "En cas de fatigue"

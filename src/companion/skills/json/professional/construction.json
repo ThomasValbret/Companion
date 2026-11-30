@@ -1,0 +1,96 @@
+{
+  "name": "construction",
+  "description": "Bâtiment, travaux publics et chantiers",
+  "version": "1.0",
+  "domain": {
+    "id": "construction",
+    "label": "Bâtiment/TP",
+    "characteristics": [
+      "Hiérarchie forte (chef de chantier, ouvrier, intérimaire)",
+      "Temporalité météo-dépendante",
+      "Sécurité comme priorité réglementaire",
+      "Sous-traitance en cascade"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "con_safety_pressure",
+      "name": "Pression sur la sécurité",
+      "description": "Les règles de sécurité sont contournées pour gagner du temps",
+      "said": "On n'a pas le temps pour les EPI aujourd'hui",
+      "done": "Mise en danger par pression de délai",
+      "risk_level": "critical",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "con_subcontract_blame",
+      "name": "Blâme en cascade",
+      "description": "Un retard ou défaut est systématiquement rejeté sur le sous-traitant",
+      "said": "C'est la faute de l'entreprise en amont",
+      "done": "Responsabilisation déléguée sans enquête",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "con_hours_informal",
+      "name": "Heures informelles",
+      "description": "Des heures supplémentaires sont imposées sans formalisation",
+      "said": "Il faut finir ce soir, c'est le client qui veut",
+      "done": "Extension du temps de travail sans contrat",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "con_temporary_status",
+      "name": "Statut précaire",
+      "description": "La précarité du contrat est utilisée comme menace implicite",
+      "said": "On verra pour la prochaine mission",
+      "done": "Contrôle par l'incertitude du renouvellement",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "con_weather_excuse",
+      "name": "Excuse météo",
+      "description": "La météo est invoquée pour justifier un dépassement de délai sans responsable",
+      "said": "Avec cette pluie, on ne peut rien faire",
+      "done": "Déresponsabilisation par un facteur externe",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    }
+  ],
+  "options": [
+    {
+      "id": "con_dpae",
+      "label": "DPAE et contrat",
+      "action": "Vérifier la déclaration préalable à l'embauche et le contrat",
+      "risk": 0,
+      "benefit": "Légalité du contrat",
+      "when": "Dès l'arrivée sur chantier"
+    },
+    {
+      "id": "con_chsct",
+      "label": "CHSCT",
+      "action": "Contacter le responsable sécurité ou le CHSCT",
+      "risk": 1,
+      "benefit": "Protection santé-sécurité",
+      "when": "En cas de risque immédiat"
+    },
+    {
+      "id": "con_trace_horaire",
+      "label": "Pointage",
+      "action": "Noter précisément les heures effectuées et les conditions",
+      "risk": 0,
+      "benefit": "Preuve pour réclamations",
+      "when": "Chaque jour"
+    },
+    {
+      "id": "con_inspection",
+      "label": "Inspection du travail",
+      "action": "Saisir l'inspection du travail en cas de danger grave",
+      "risk": 2,
+      "benefit": "Intervention réglementaire",
+      "when": "En cas de mise en danger"
+    }
+  ]
+}

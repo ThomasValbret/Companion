@@ -1,0 +1,96 @@
+{
+  "name": "retail",
+  "description": "Commerce de détail, grande distribution et vente en magasin",
+  "version": "1.0",
+  "domain": {
+    "id": "retail",
+    "label": "Commerce de détail",
+    "characteristics": [
+      "Hiérarchie simple (manager, vendeur, caissier)",
+      "Métriques de performance explicites (CA, panier moyen)",
+      "Client comme évaluateur direct",
+      "Temporalité par pics (soldes, fêtes)"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "ret_target_pressure",
+      "name": "Pression des objectifs",
+      "description": "Des objectifs commerciaux sont imposés sans moyens adaptés",
+      "said": "Il faut atteindre le quota, quoi qu'il arrive",
+      "done": "Responsabilisation des résultats sans contrôle sur les moyens",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "ret_customer_surveillance",
+      "name": "Surveillance par le client",
+      "description": "L'évaluation par le client est utilisée comme outil de contrôle",
+      "said": "Tu as eu une mauvaise évaluation, il faut faire attention",
+      "done": "Contrôle permanent par la satisfaction client",
+      "risk_level": "low",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "ret_flexibility_exploitation",
+      "name": "Flexibilité exploitée",
+      "description": "La polyvalence demandée dépasse le cadre du poste",
+      "said": "Tu es polyvalent, tu peux faire ça aussi",
+      "done": "Extension des tâches sans reconnaissance",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "ret_team_comparison",
+      "name": "Comparaison d'équipe",
+      "description": "La performance individuelle est comparée à celle d'autres magasins",
+      "said": "Le magasin X fait mieux que toi",
+      "done": "Isolement par comparaison latérale",
+      "risk_level": "low",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "ret_inventory_blame",
+      "name": "Blâme sur l'inventaire",
+      "description": "Les écarts d'inventaire sont systématiquement imputés au personnel",
+      "said": "Il manque des articles, il va falloir expliquer",
+      "done": "Responsabilisation rétroactive sans enquête",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    }
+  ],
+  "options": [
+    {
+      "id": "ret_objectifs_ecrits",
+      "label": "Objectifs écrits",
+      "action": "Demander des objectifs chiffrés et réalistes par écrit",
+      "risk": 0,
+      "benefit": "Clarté sur les attentes",
+      "when": "Dès l'entretien annuel"
+    },
+    {
+      "id": "refus_hors_scope",
+      "label": "Refus hors scope",
+      "action": "Refuser poliment les tâches hors fiche de poste sans formation",
+      "risk": 1,
+      "benefit": "Protection des limites",
+      "when": "Quand la polyvalence devient abus"
+    },
+    {
+      "id": "ret_documentation",
+      "label": "Documentation des écarts",
+      "action": "Documenter les écarts d'inventaire avec contexte (vol, casse, erreur système)",
+      "risk": 0,
+      "benefit": "Preuve en cas de blâme injustifié",
+      "when": "Dès le premier écart"
+    },
+    {
+      "id": "ret_soutien_collégial",
+      "label": "Soutien collégial",
+      "action": "S'appuyer sur les collègues pour valider la charge de travail",
+      "risk": 1,
+      "benefit": "Contre-pouvoir par le collectif",
+      "when": "Quand la pression devient individuelle"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fixture-dem7-001",
+  "description": "Message fictif institutionnel — entrée pour pipeline hypothèses → options/brouillon",
+  "user_intent": "Accepter sans me défaire",
+  "received_text": "Cher collègue,\nCompte tenu des recommandations du service, je souhaite que vous ayez la première semaine un seul dossier comme référent. Nous ferons le point en fin de semaine avant d'adapter votre charge. Je remercie d'avance du respect de ces consignes.\nBien à vous.",
+  "expected": {
+    "hypotheses_min": 1,
+    "status_field_required": true,
+    "pipeline_steps": ["entry", "hypotheses", "options", "drafts"]
+  }
+}

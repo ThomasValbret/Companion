@@ -1,0 +1,79 @@
+{
+  "name": "option_synthesizer",
+  "description": "Templates d'options d'action avec évaluation risque/bénéfice",
+  "version": "1.0",
+  "options": [
+    {
+      "id": "documenter",
+      "label": "Documenter silencieusement",
+      "action": "Note la date, l'heure, le contexte, le module d'analyse",
+      "risk_level": 0,
+      "risk_description": "Aucun immédiat",
+      "benefit": "Création d'un dossier factuel si escalade ultérieure",
+      "when_to_use": "Première réaction, collecte d'informations, incertitude élevée"
+    },
+    {
+      "id": "reponse_absorbante",
+      "label": "Réponse absorbante",
+      "action": "Merci, c'est un traitement en cours. (Ne valide pas l'accusation, ne la réfute pas non plus.)",
+      "risk_level": 1,
+      "risk_description": "Faible. Le chef peut insister.",
+      "benefit": "Vous ne rentrez pas dans le jeu allusif",
+      "when_to_use": "Quand on veut éviter le conflit sans valider la frame"
+    },
+    {
+      "id": "refutation_factuelle",
+      "label": "Réfutation factuelle",
+      "action": "Correction factuelle sans émotion sur un point précis",
+      "risk_level": 3,
+      "risk_description": "Très élevé. Interprété comme de la défensive ou un déni.",
+      "benefit": "Aucun bénéfice relationnel probable",
+      "when_to_use": "Rarement. Seulement quand la correction est essentielle et documentable"
+    },
+    {
+      "id": "confrontation_directe",
+      "label": "Confrontation directe",
+      "action": "Question ouverte sur le lien entre deux faits",
+      "risk_level": 3,
+      "risk_description": "Élevé. Procès d'intention, étiquetage.",
+      "benefit": "Néant, sauf si vous cherchez à forcer une crise documentable",
+      "when_to_use": "Dernier recours, quand la situation est déjà irréversible"
+    },
+    {
+      "id": "demande_clarification",
+      "label": "Demande de clarification",
+      "action": "Questions factuelles précises sur les modalités concrètes",
+      "risk_level": 2,
+      "risk_description": "Peut être perçu comme de la défensive. L'autre peut refuser de préciser.",
+      "benefit": "Transforme l'évaluation unilatérale en rendez-vous structuré",
+      "when_to_use": "Quand la situation est floue et que vous avez besoin de repères"
+    },
+    {
+      "id": "acceptation_tactique",
+      "label": "Acceptation tactique",
+      "action": "Accepte la décision tout en conservant la dignité et la lucidité",
+      "risk_level": 2,
+      "risk_description": "Peut valider implicitement une frame restrictive",
+      "benefit": "Préserve le lien, évite l'escalade, maintient la position",
+      "when_to_use": "Quand le rapport de force est défavorable et que le temps joue pour vous"
+    },
+    {
+      "id": "report_tactique",
+      "label": "Report tactique",
+      "action": "Reporte la décision sans fermer la porte, en proposant une date",
+      "risk_level": 2,
+      "risk_description": "Donne un délai qu'il faut tenir",
+      "benefit": "Maintient la position sans confrontation",
+      "when_to_use": "Quand on a besoin de temps pour préparer une réponse ou un recours"
+    },
+    {
+      "id": "inaction_observatrice",
+      "label": "Inaction observatrice",
+      "action": "Ne pas répondre immédiatement, observer, attendre le prochain mouvement",
+      "risk_level": 1,
+      "risk_description": "Le contrat est validé par défaut",
+      "benefit": "Vous ne vous engagez pas dans une dispute écrite, vous gardez la initiative",
+      "when_to_use": "Quand la réponse hâtive risque de vous enfermer"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "arts",
+  "description": "Arts, spectacles vivants et industries créatives",
+  "version": "1.0",
+  "domain": {
+    "id": "arts",
+    "label": "Arts/Spectacles",
+    "characteristics": [
+      "Évaluation subjective forte",
+      "Hiérarchie informelle (metteur en scène, artiste, technicien)",
+      "Temporalité par projets (création, tournée)",
+      "Culture de la passion comme justification"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "art_passion_exploitation",
+      "name": "Exploitation par la passion",
+      "description": "Le désir d'exercer le métier est utilisé pour justifier des conditions difficiles",
+      "said": "C'est la passion qui compte, pas le salaire",
+      "done": "Dévaluation monétaire par la vocation",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "art_subjective_evaluation",
+      "name": "Évaluation subjective",
+      "description": "La qualité du travail est jugée sans critères explicites",
+      "said": "Ce n'est pas tout à fait ça, il manque quelque chose",
+      "done": "Critique sans objet impossible à réfuter",
+      "risk_level": "medium",
+      "structural_rule": "impossibilite_refutation"
+    },
+    {
+      "id": "art_informal_hierarchy",
+      "name": "Hiérarchie informelle",
+      "description": "Des ordres sont donnés sans cadre formel, empêchant le recours",
+      "said": "On va faire comme ça, c'est mieux",
+      "done": "Décision unilatérale sans processus",
+      "risk_level": "low",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "art_network_pressure",
+      "name": "Pression du réseau",
+      "description": "La menace implicite de ne plus être recommandé est utilisée comme levier",
+      "said": "Dans ce milieu, on se connaît tous",
+      "done": "Contrôle par la réputation et l'exclusion sociale",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "art_appropriation",
+      "name": "Appropriation créative",
+      "description": "La contribution de l'artiste est récupérée sans reconnaissance",
+      "said": "C'est une création collective",
+      "done": "Effacement de la paternité individuelle",
+      "risk_level": "medium",
+      "structural_rule": "proxy"
+    }
+  ],
+  "options": [
+    {
+      "id": "art_contrat",
+      "label": "Contrat écrit",
+      "action": "Exiger un contrat précisant droits, rémunération et crédits",
+      "risk": 0,
+      "benefit": "Protection juridique",
+      "when": "Avant toute collaboration"
+    },
+    {
+      "id": "art_trace",
+      "label": "Traces créatives",
+      "action": "Conserver toutes les versions, maquettes et échanges",
+      "risk": 0,
+      "benefit": "Preuve de paternité",
+      "when": "Tout au long du projet"
+    },
+    {
+      "id": "art_criteria",
+      "label": "Critères explicites",
+      "action": "Demander des critères objectifs d'évaluation avant le jugement",
+      "risk": 1,
+      "benefit": "Sortie de la subjectivité",
+      "when": "Avant toute évaluation"
+    },
+    {
+      "id": "art_syndicat",
+      "label": "Syndicat ou collectif",
+      "action": "Se rapprocher d'un syndicat d'artistes ou d'un collectif",
+      "risk": 1,
+      "benefit": "Appui collectif",
+      "when": "En cas d'isolement"
+    }
+  ]
+}

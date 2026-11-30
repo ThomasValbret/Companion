@@ -1,0 +1,82 @@
+name: artisanat
+description: Artisanat, métiers manuels et indépendants techniques
+version: "1.0"
+
+domain:
+  id: artisanat
+  label: Artisanat/Indépendant
+  characteristics:
+    - "Autonomie de travail forte"
+    - "Relation directe avec le client"
+    - "Évaluation par le résultat concret"
+    - "Temporalité liée aux délais de fabrication"
+
+patterns:
+  - id: art_scope_creep
+    name: "Extension de périmètre"
+    description: "Le client demande des travaux supplémentaires sans révision du devis"
+    said: "Pendant que tu y es, tu pourrais aussi..."
+    done: "Augmentation de la charge sans augmentation du prix"
+    risk_level: medium
+    structural_rule: forme_fonction
+
+  - id: art_payment_delay
+    name: "Retard de paiement habitué"
+    description: "Le retard de paiement est normalisé comme acceptable"
+    said: "Tu sais comment c'est, on paie à 60 jours ici"
+    done: "Imposition de délais de paiement non négociés"
+    risk_level: medium
+    structural_rule: asymetrie_distribution
+
+  - id: art_devaluation
+    name: "Dévaluation du métier"
+    description: "Le prix du travail est contesté par comparaison avec des solutions non professionnelles"
+    said: "Sur internet ça coûte moins cher"
+    done: "Comparaison dévalorisante avec des standards non comparables"
+    risk_level: low
+    structural_rule: proxy
+
+  - id: art_urgence_client
+    name: "Urgence du client"
+    description: "Une urgence client est invoquée pour justifier un délai impossible"
+    said: "C'est urgent, j'ai besoin pour demain"
+    done: "Report de la planification par pression émotionnelle"
+    risk_level: low
+    structural_rule: forme_fonction
+
+  - id: art_material_blame
+    name: "Blâme sur la matière"
+    description: "Un défaut est attribué au matériau choisi par l'artisan alors que le client l'a imposé"
+    said: "C'est parce que tu as utilisé ce matériau"
+    done: "Responsabilisation rétroactive d'un choix validé"
+    risk_level: low
+    structural_rule: asymetrie_distribution
+
+options:
+  - id: art_devis_detaille
+    label: "Devis détaillé"
+    action: "Établir un devis précis avec périmètre, matériaux, délais et conditions"
+    risk: 0
+    benefit: "Référence contractuelle"
+    when: "Avant tout commencement"
+
+  - id: art_avenant
+    label: "Avenant écrit"
+    action: "Refuser toute modification sans avenant écrit signé"
+    risk: 1
+    benefit: "Protection contre le scope creep"
+    when: "Dès la première demande supplémentaire"
+
+  - id: art_acompte
+    label: "Acompte et conditions"
+    action: "Demander un acompte et des conditions de paiement claires"
+    risk: 1
+    benefit: "Sécurisation financière"
+    when: "Avant la commande"
+
+  - id: art_photos
+    label: "Tracé photographique"
+    action: "Photographier chaque étape du travail"
+    risk: 0
+    benefit: "Preuve en cas de contestation"
+    when: "Tout au long de la prestation"

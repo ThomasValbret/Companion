@@ -1,0 +1,113 @@
+{
+  "name": "medical",
+  "description": "Milieu médical et hospitalier",
+  "version": "1.0",
+  "domain": {
+    "id": "medical",
+    "label": "Médical/Hospitalier",
+    "characteristics": [
+      "Hiérarchie stricte (interne, chef, cadre)",
+      "Responsabilité juridique élevée",
+      "Données sensibles (DP, antécédents)",
+      "Temporalité contrainte (gardes, astreintes)"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "med_diffusion_dp",
+      "name": "Diffusion de données sensibles",
+      "description": "Mention de conditions personnelles dans un email groupé",
+      "said": "Compte tenu de vos antécédents...",
+      "done": "Exposition publique de données DP à un groupe",
+      "risk_level": "critical",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "med_probation",
+      "name": "Mise en probation",
+      "description": "Réduction d'autonomie présentée comme mesure protectrice",
+      "said": "Dans un premier temps, un seul dossier",
+      "done": "Gradation restrictive sans date de fin",
+      "risk_level": "high",
+      "structural_rule": "impossibilite_refutation"
+    },
+    {
+      "id": "med_proxy_performance",
+      "name": "Proxy de performance",
+      "description": "Remarque sur un attribut physique liée à une évaluation professionnelle",
+      "said": "Remarque sur l'apparence / le style",
+      "done": "Critique de performance déguisée en observation médicale",
+      "risk_level": "high",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "med_supervision",
+      "name": "Supervision intrusive",
+      "description": "Surveillance présentée comme accompagnement",
+      "said": "Nous ferons le point régulièrement",
+      "done": "Contrôle renforcé sans critères d'évaluation objectifs",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "med_recommendation",
+      "name": "Recommandation externe",
+      "description": "Décision justifiée par un avis externe sans consentement",
+      "said": "Sur recommandation du Dr X",
+      "done": "Externalisation de la responsabilité décisionnelle",
+      "risk_level": "medium",
+      "structural_rule": "changement_cadre"
+    },
+    {
+      "id": "med_temporalite",
+      "name": "Temporalité floue",
+      "description": "Report sans date concrète",
+      "said": "On verra en fin de semaine",
+      "done": "Suspension de décision sans engagement",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    }
+  ],
+  "options": [
+    {
+      "id": "med_doc_silencieuse",
+      "label": "Documentation silencieuse",
+      "action": "Conserver l'email et le contexte sans réponse immédiate",
+      "risk": 0,
+      "benefit": "Dossier factuel créé",
+      "when": "Toute situation ambiguë"
+    },
+    {
+      "id": "med_clarification_ecrite",
+      "label": "Demande de clarification écrite",
+      "action": "Demander par écrit les modalités exactes et la durée",
+      "risk": 1,
+      "benefit": "Création d'une trace objective",
+      "when": "Quand les mesures ne sont pas précisément définies"
+    },
+    {
+      "id": "med_entretien_prive",
+      "label": "Demande d'entretien privé",
+      "action": "Demander un échange en tête-à-tête hors groupe",
+      "risk": 2,
+      "benefit": "Réduction de l'exposition publique",
+      "when": "Quand des données sensibles sont évoquées en groupe"
+    },
+    {
+      "id": "med_reponse_absorbante",
+      "label": "Réponse absorbante",
+      "action": "Accuser réception sans valider la frame",
+      "risk": 1,
+      "benefit": "Ne rentre pas dans le jeu allusif",
+      "when": "Quand la situation est encore réversible"
+    },
+    {
+      "id": "med_syndicat",
+      "label": "Consultation externe",
+      "action": "Demander un avis auprès d'un représentant ou d'un conseil",
+      "risk": 2,
+      "benefit": "Obtention d'une perspective extérieure",
+      "when": "Quand l'isolement est maximal"
+    }
+  ]
+}

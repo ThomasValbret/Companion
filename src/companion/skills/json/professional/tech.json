@@ -1,0 +1,96 @@
+{
+  "name": "tech",
+  "description": "Milieu de la tech et du développement informatique",
+  "version": "1.0",
+  "domain": {
+    "id": "tech",
+    "label": "Tech/Informatique",
+    "characteristics": [
+      "Méritocratie apparente",
+      "Communication asynchrone (Slack, email)",
+      "Évaluation par livrables",
+      "Culture de la 'vibe'"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "tech_vibe_fit",
+      "name": "Ajustement culturel",
+      "description": "Une critique de performance est formulée comme un problème de 'culture'",
+      "said": "Ce n'est pas vraiment notre culture ici",
+      "done": "Critique de la non-conformité sociale",
+      "risk_level": "medium",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "tech_buzzword",
+      "name": "Masquage par jargon",
+      "description": "Une décision arbitraire est justifiée par un concept technique vague",
+      "said": "Ce n'est pas scalable",
+      "done": "Refus technique sans justification mesurable",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "tech_code_review",
+      "name": "Review comme arme",
+      "description": "La revue de code est utilisée pour critiquer la personne, pas le code",
+      "said": "Il faut revoir ton approche globale",
+      "done": "Remise en cause de la compétence via le code",
+      "risk_level": "medium",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "tech_hackathon",
+      "name": "Compétition informelle",
+      "description": "Une activité optionnelle devient un critère d'évaluation implicite",
+      "said": "Ce serait bien que tu participes au hackathon",
+      "done": "Extension du temps de travail sans compensation",
+      "risk_level": "low",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "tech_stack_blame",
+      "name": "Blame sur la stack",
+      "description": "Les problèmes sont attribués aux technologies choisies par l'individu",
+      "said": "On aurait dû choisir X plutôt que Y",
+      "done": "Responsabilisation rétroactive d'un choix validé",
+      "risk_level": "low",
+      "structural_rule": "asymetrie_distribution"
+    }
+  ],
+  "options": [
+    {
+      "id": "tech_traces_ecrites",
+      "label": "Traces écrites",
+      "action": "Tout décision technique est confirmée par écrit (email, ticket)",
+      "risk": 0,
+      "benefit": "Preuve des choix et des validations",
+      "when": "Toute décision architecturale"
+    },
+    {
+      "id": "tech_metriques",
+      "label": "Métriques objectives",
+      "action": "Demander des KPI mesurables pour toute critique de performance",
+      "risk": 1,
+      "benefit": "Déplacement du jugement subjectif vers l'objectif",
+      "when": "Quand la 'culture' est invoquée"
+    },
+    {
+      "id": "tech_documentation",
+      "label": "Documentation systématique",
+      "action": "Documenter toute revue et toute décision technique",
+      "risk": 0,
+      "benefit": "Dossier en cas de conflit",
+      "when": "Dès le début du projet"
+    },
+    {
+      "id": "tech_1to1",
+      "label": "Entretiens réguliers",
+      "action": "Demander des points réguliers structurés avec feedback écrit",
+      "risk": 1,
+      "benefit": "Anticipation des problèmes",
+      "when": "Dès l'intégration"
+    }
+  ]
+}

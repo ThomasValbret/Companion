@@ -1,0 +1,82 @@
+name: education
+description: Milieu de l'enseignement et de l'éducation
+version: "1.0"
+
+domain:
+  id: education
+  label: Éducation/Enseignement
+  characteristics:
+    - "Rapport pédagogique (savoir/pouvoir)"
+    - "Évaluation constante"
+    - "Mixité des âges et statuts"
+    - "Institution protectrice/patronne"
+
+patterns:
+  - id: edu_evaluation_morale
+    name: "Évaluation morale"
+    description: "Une note ou un commentaire porte sur la personne, pas sur le travail"
+    said: "Il faut faire un effort d'adaptation"
+    done: "Évaluation de la conformité sociale, pas de la compétence"
+    risk_level: high
+    structural_rule: proxy
+
+  - id: edu_infantilisation
+    name: "Infantilisation"
+    description: "Traitement comme un élève alors que la relation est d'adulte à adulte"
+    said: "On va prendre soin de toi"
+    done: "Patronnage déguisé en bienveillance"
+    risk_level: medium
+    structural_rule: forme_fonction
+
+  - id: edu_bon_eleve
+    name: "Cadre du bon élève"
+    description: "L'interlocuteur est ramené à la position d'élève quoi que l'on fasse"
+    said: "Tu as encore beaucoup à apprendre"
+    done: "Invisibilisation de l'expertise existante"
+    risk_level: medium
+    structural_rule: changement_cadre
+
+  - id: edu_fermeture
+    name: "Fermeture du dialogue"
+    description: "Une question est interprétée comme un manque de confiance"
+    said: "Tu ne me fais pas confiance ?"
+    done: "Inversion de la charge de preuve"
+    risk_level: high
+    structural_rule: impossibilite_refutation
+
+  - id: edu_comparaison
+    name: "Comparaison latérale"
+    description: "Comparaison implicite avec un autre élève/enseignant"
+    said: "Les autres n'ont pas ce problème"
+    done: "Isolement par référence à un groupe fictivement homogène"
+    risk_level: low
+    structural_rule: asymetrie_distribution
+
+options:
+  - id: edu_travail_ecrit
+    label: "Travail écrit"
+    action: "Tout faire par écrit, même les échanges informels"
+    risk: 0
+    benefit: "Trace objective"
+    when: "Dès le début de la relation"
+
+  - id: edu_bilan_objet
+    label: "Bilan objectif"
+    action: "Demander des critères d'évaluation précis et mesurables"
+    risk: 1
+    benefit: "Déplacement du jugement moral vers l'évaluation factuelle"
+    when: "Quand l'évaluation devient subjective"
+
+  - id: edu_refus_cadre
+    label: "Refus de cadre"
+    action: "Rappeler poliment la nature adulte de la relation"
+    risk: 2
+    benefit: "Rééquilibrage de la relation"
+    when: "Quand l'infantilisation est récurrente"
+
+  - id: edu_documentation
+    label: "Documentation"
+    action: "Noter dates, contenus, témoins de chaque échange"
+    risk: 0
+    benefit: "Dossier en cas d'escalade"
+    when: "Tout au long de la relation"

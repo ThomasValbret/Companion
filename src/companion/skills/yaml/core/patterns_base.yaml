@@ -1,0 +1,107 @@
+name: patterns_base
+description: Patterns universels de communication, indépendants du contexte
+version: "1.0"
+
+levels:
+  - id: lexical
+    name: Lexical
+    description: Mots-clés et lemmes isolés
+    examples: ["désolé", "retard", "nous verrons"]
+    technique: "Regex, dictionnaires, stemming"
+
+  - id: syntagmatique
+    name: Syntagmatique
+    description: Collocations et chunks syntaxiques
+    examples: ["compte tenu de", "je remercie d'avance"]
+    technique: "POS tagging, dependency parsing"
+
+  - id: sequentiel
+    name: Séquentiel
+    description: Enchaînements de phrases ou tours de parole
+    examples: ["Remarque physique → silence → remarque répétée"]
+    technique: "Règles de transitions d'états"
+
+  - id: pragmatique
+    name: Pragmatique/Interactionnel
+    description: Rôles relationnels dans le dialogue
+    examples: ["Chef qui surveille vs collègue qui inquiète"]
+    technique: "Analyse de pouvoir, face-threatening acts"
+
+  - id: institutionnel
+    name: Institutionnel
+    description: Frames normatives qui encadrent l'échange
+    examples: ["'Difficultés passées' invoquées comme justification"]
+    technique: "Frame Semantics, analyse de discours institutionnel"
+
+  - id: double_bind
+    name: Double-bind
+    description: Structures où toute réponse confirme la cible
+    examples: ["Accepte = tu es fragile ; refuses = tu es agressif"]
+    technique: "Logique modale, théorie des jeux"
+
+structural_rules:
+  - id: forme_fonction
+    name: "Corrélation forme-fonction"
+    description: "Quand la politesse est disproportionnée par rapport à l'action demandée, elle est fonctionnelle (masque, adoucit, infantilise)."
+    cues:
+      - "Formules de courtoisie excessives"
+      - "Remerciements avant l'acte"
+      - "Excuses répétées sans faute avouée"
+
+  - id: proxy
+    name: "Détection de proxy"
+    description: "Un énoncé sur X qui survient systématiquement dans un contexte Y sans lien causal démontrable est un proxy pour Y."
+    cues:
+      - "Remarque sur un trait physique dans un contexte de performance"
+      - "Commentaire sur l'apparence lors d'un retard"
+      - "Observation sur le style de communication dans une évaluation"
+
+  - id: asymetrie_distribution
+    name: "Asymétrie de distribution"
+    description: "Si une remarque n'est faite que dans des positions de pouvoir sans risque, c'est un acte de pouvoir."
+    cues:
+      - "Remarque faite en public, jamais en privé"
+      - "Critique postérieure, jamais préventive"
+      - "Observation unilatérale sans dialogue"
+
+  - id: impossibilite_refutation
+    name: "Impossibilité de la réfutation directe"
+    description: "Un message qui ne peut pas être contesté sans apparaître comme déraisonnable est un double-bind."
+    cues:
+      - "Accusation déguisée en préoccupation"
+      - "Ordre formulé comme une suggestion bienveillante"
+      - "Restriction présentée comme une protection"
+
+  - id: changement_cadre
+    name: "Changement de cadre imposé"
+    description: "Passage d'un registre à un autre sans consentement de l'interlocuteur."
+    cues:
+      - "Passage du professionnel au personnel sans transition"
+      - "Invasion de la sphère privée dans un contexte formel"
+      - "Utilisation de données sensibles hors de leur contexte"
+
+risk_markers:
+  - id: rm_public_exposure
+    name: "Exposition publique"
+    description: "Diffusion d'informations personnelles à un groupe"
+    severity: high
+
+  - id: rm_proxy_attack
+    name: "Attaque par proxy"
+    description: "Critique indirecte via un attribut apparenté"
+    severity: high
+
+  - id: rm_infantilization
+    name: "Infantilisation"
+    description: "Traitement comme incapable d'autonomie"
+    severity: medium
+
+  - id: rm_frame_imposition
+    name: "Imposition de cadre"
+    description: "Redefinition unilatérale de la relation"
+    severity: medium
+
+  - id: rm_double_bind
+    name: "Double-bind"
+    description: "Piège où toute réponse confirme une étiquette"
+    severity: critical

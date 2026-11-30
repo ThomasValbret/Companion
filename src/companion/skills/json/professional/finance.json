@@ -1,0 +1,96 @@
+{
+  "name": "finance",
+  "description": "Milieu bancaire, financier et de la gestion de patrimoine",
+  "version": "1.0",
+  "domain": {
+    "id": "finance",
+    "label": "Finance/Banque",
+    "characteristics": [
+      "Confidentialité stricte (secret professionnel)",
+      "Évaluation par chiffres et rendement",
+      "Temporalité rapide (marchés, deadlines)",
+      "Asymétrie d'information structurée"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "fin_opacity_product",
+      "name": "Opacité du produit",
+      "description": "Un produit complexe est présenté comme simple et sans risque",
+      "said": "C'est un produit sécurisé, sans surprise",
+      "done": "Dissimulation des clauses de risque dans du jargon technique",
+      "risk_level": "high",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "fin_urgency_pressure",
+      "name": "Pression temporelle",
+      "description": "Une décision est présentée comme urgente pour empêcher la réflexion",
+      "said": "Il faut décider avant la clôture du marché",
+      "done": "Réduction du temps de décision par artifice de deadline",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "fin_proxy_risk",
+      "name": "Proxy de risque personnel",
+      "description": "Un refus d'opération est attribué à la situation personnelle du client",
+      "said": "Compte tenu de votre profil...",
+      "done": "Responsabilisation du client pour un refus de la banque",
+      "risk_level": "medium",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "fin_exclusivity_trap",
+      "name": "Piège d'exclusivité",
+      "description": "Un avantage conditionnel crée une dépendance artificielle",
+      "said": "Ce taux n'est valable que si vous centralisez tous vos comptes",
+      "done": "Conditionnalité déguisée en opportunité",
+      "risk_level": "low",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "fin_oral_promise",
+      "name": "Promesse orale non contractuelle",
+      "description": "Une garantie est donnée verbalement mais absente du contrat",
+      "said": "Bien sûr, vous serez couvert",
+      "done": "Engagement oral sans valeur légale",
+      "risk_level": "high",
+      "structural_rule": "impossibilite_refutation"
+    }
+  ],
+  "options": [
+    {
+      "id": "fin_ecrit",
+      "label": "Confirmation écrite",
+      "action": "Demander confirmation écrite de toute promesse ou garantie",
+      "risk": 0,
+      "benefit": "Preuve en cas de litige",
+      "when": "Toute promesse orale"
+    },
+    {
+      "id": "fin_delai_reflexion",
+      "label": "Délai de réflexion",
+      "action": "Demander 24 à 48h de réflexion malgré l'urgence présentée",
+      "risk": 1,
+      "benefit": "Sortie de la pression temporelle",
+      "when": "Quand une deadline artificielle est imposée"
+    },
+    {
+      "id": "fin_second_avis",
+      "label": "Second avis indépendant",
+      "action": "Consulter un conseiller externe ou un comparateur indépendant",
+      "risk": 1,
+      "benefit": "Validation externe du conseil",
+      "when": "Pour tout produit structuré ou complexe"
+    },
+    {
+      "id": "fin_documentation",
+      "label": "Documentation complète",
+      "action": "Demander le dossier complet (fiches, conditions générales, historique)",
+      "risk": 0,
+      "benefit": "Transparence sur le produit proposé",
+      "when": "Dès la proposition d'un produit"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "conflict_resolution",
+  "description": "Résolution de conflits, médiation et confrontation directe",
+  "version": "1.0",
+  "domain": {
+    "id": "conflict_resolution",
+    "label": "Résolution de conflits",
+    "characteristics": [
+      "Émotion forte",
+      "Enjeux relationnels ou matériels",
+      "Besoin de reconnaissance",
+      "Temporalité accélérée"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "cr_emotional_flood",
+      "name": "Inondation émotionnelle",
+      "description": "Un débordement émotionnel empêche la résolution rationnelle",
+      "said": "Tu ne comprends rien, tu es égoïste !",
+      "done": "Blocage de la communication par l'affect",
+      "risk_level": "medium",
+      "structural_rule": "forme_fonction"
+    },
+    {
+      "id": "cr_character_attack",
+      "name": "Attaque du caractère",
+      "description": "Le conflit sur un comportement devient une attaque sur la personne",
+      "said": "C'est parce que tu es comme ça",
+      "done": "Déplacement du comportement vers l'identité",
+      "risk_level": "high",
+      "structural_rule": "proxy"
+    },
+    {
+      "id": "cr_history_weapon",
+      "name": "Arme de l'historique",
+      "description": "Des erreurs passées sont invoquées pour disqualifier la position actuelle",
+      "said": "Tu as déjà fait la même erreur",
+      "done": "Rapport de force par l'historique",
+      "risk_level": "medium",
+      "structural_rule": "asymetrie_distribution"
+    },
+    {
+      "id": "cr_double_bind_apology",
+      "name": "Double-bind de l'excuse",
+      "description": "Toute excuse est interprétée comme une confirmation de culpabilité",
+      "said": "Tu t'excuses, donc tu reconnais que j'ai raison",
+      "done": "Piège où l'excuse = défaite",
+      "risk_level": "high",
+      "structural_rule": "impossibilite_refutation"
+    },
+    {
+      "id": "cr_neutrality_trap",
+      "name": "Piège de la neutralité",
+      "description": "Le refus de prendre parti est interprété comme un soutien à l'autre",
+      "said": "Si tu ne dis rien, c'est que tu es de son côté",
+      "done": "Forçage de l'allégeance",
+      "risk_level": "medium",
+      "structural_rule": "impossibilite_refutation"
+    }
+  ],
+  "options": [
+    {
+      "id": "cr_pause",
+      "label": "Pause",
+      "action": "Proposer une pause de 10 minutes pour baisser la tension",
+      "risk": 0,
+      "benefit": "Réduction de l'affect",
+      "when": "Dès que l'émotion monte"
+    },
+    {
+      "id": "cr_reformulation",
+      "label": "Reformulation",
+      "action": "Reformuler ce que l'autre dit pour montrer la compréhension",
+      "risk": 0,
+      "benefit": "Désamorçage par l'écoute",
+      "when": "En cas de malentendu"
+    },
+    {
+      "id": "cr_facts",
+      "label": "Focus sur les faits",
+      "action": "Ramener la conversation aux faits observables",
+      "risk": 1,
+      "benefit": "Sortie de l'interprétation",
+      "when": "Quand l'attaque devient personnelle"
+    },
+    {
+      "id": "cr_mediation",
+      "label": "Médiation",
+      "action": "Proposer un tiers neutre pour faciliter le dialogue",
+      "risk": 2,
+      "benefit": "Intervention extérieure",
+      "when": "En cas de blocage"
+    }
+  ]
+}
