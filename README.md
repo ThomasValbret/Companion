@@ -1,4 +1,8 @@
+<img src="https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/4230ac3aebfb220a2c186a7b709fa870a9024b19/images/Companion.webp" width="100%" alt="Deux oiseaux en papier reliés par un fil">
+
 # Companion
+
+[Prérequis](#prérequis) · [Contenu](#contenu) · [Invariant](#invariant-dem-7)
 
 Agent consommateur du SDK [NimAgentLibrary](https://github.com/ThomasValbret/NimAgentLibrary) :
 analyse de communication, hypothèses NeuroA, options et brouillons.
